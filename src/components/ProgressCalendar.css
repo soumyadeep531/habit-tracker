@@ -1,0 +1,364 @@
+/* ===================================
+   PROGRESS CALENDAR STYLES
+   Dark theme calendar for habit tracking
+   =================================== */
+
+.progress-calendar-container {
+    background: #161616;
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 24px;
+}
+
+.calendar-header {
+    margin-bottom: 20px;
+}
+
+.calendar-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.calendar-subtitle {
+    font-size: 14px;
+    color: #888;
+}
+
+.calendar-wrapper {
+    margin-bottom: 20px;
+}
+
+/* ===================================
+   REACT-CALENDAR CUSTOM STYLING
+   =================================== */
+
+.custom-calendar {
+    width: 100%;
+    background: #0f0f0f;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 16px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navigation */
+.custom-calendar .react-calendar__navigation {
+    display: flex;
+    margin-bottom: 16px;
+    height: 44px;
+}
+
+.custom-calendar .react-calendar__navigation button {
+    color: #fff;
+    background: #161616;
+    border: 1px solid #333;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 12px;
+    transition: all 0.2s;
+}
+
+.custom-calendar .react-calendar__navigation button:hover:not(:disabled) {
+    background: #222;
+    border-color: #444;
+}
+
+.custom-calendar .react-calendar__navigation button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+/* Month/Year label */
+.custom-calendar .react-calendar__navigation__label {
+    font-weight: 700;
+    font-size: 16px;
+    flex-grow: 1 !important;
+}
+
+/* Weekday labels */
+.custom-calendar .react-calendar__month-view__weekdays {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.custom-calendar .react-calendar__month-view__weekdays__weekday {
+    padding: 8px 0;
+}
+
+.custom-calendar .react-calendar__month-view__weekdays abbr {
+    text-decoration: none;
+}
+
+/* Tiles (date cells) */
+.custom-calendar .react-calendar__tile {
+    position: relative;
+    aspect-ratio: 1;
+    background: #0f0f0f;
+    border: 1px solid #222;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px;
+    margin: 2px;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.custom-calendar .react-calendar__tile:hover:not(:disabled) {
+    background: #1a1a1a;
+    border-color: #444;
+    transform: scale(1.05);
+}
+
+.custom-calendar .react-calendar__tile:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+/* Current month tiles */
+.custom-calendar .react-calendar__month-view__days__day {
+    color: #fff;
+}
+
+/* Other month tiles (grayed out) */
+.custom-calendar .react-calendar__month-view__days__day--neighboringMonth {
+    color: #444;
+    opacity: 0.5;
+}
+
+/* Today tile */
+.custom-calendar .today-tile {
+    background: #1a1a2e !important;
+    border: 2px solid #4a90e2 !important;
+    font-weight: 700;
+}
+
+/* Complete tile (100%) */
+.custom-calendar .complete-tile {
+    background: linear-gradient(135deg, #0f4d0f 0%, #1a5c1a 100%) !important;
+    border-color: #4ade80 !important;
+}
+
+.custom-calendar .complete-tile:hover {
+    background: linear-gradient(135deg, #1a5c1a 0%, #256d25 100%) !important;
+}
+
+/* Partial completion tile */
+.custom-calendar .partial-tile {
+    background: linear-gradient(135deg, #4d3d0f 0%, #5c4a1a 100%) !important;
+    border-color: #f59e0b !important;
+}
+
+/* Missed tile (0% completion) */
+.custom-calendar .missed-tile {
+    background: linear-gradient(135deg, #4d0f0f 0%, #5c1a1a 100%) !important;
+    border-color: #f87171 !important;
+}
+
+/* Future dates */
+.custom-calendar .future-tile {
+    background: #0a0a0a !important;
+    border-color: #1a1a1a !important;
+    opacity: 0.4;
+}
+
+/* Active/Selected tile */
+.custom-calendar .react-calendar__tile--active {
+    background: #222 !important;
+    border: 2px solid #fff !important;
+}
+
+/* Tile content (checkmarks, indicators) */
+.tile-content {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkmark {
+    color: #4ade80;
+    font-size: 16px;
+    font-weight: 700;
+    text-shadow: 0 0 4px rgba(74, 222, 128, 0.5);
+}
+
+.partial-indicator {
+    height: 3px;
+    background: #f59e0b;
+    border-radius: 2px;
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+    transition: width 0.3s;
+}
+
+/* ===================================
+   CALENDAR LEGEND
+   =================================== */
+
+.calendar-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    background: #0f0f0f;
+    border-radius: 8px;
+    border: 1px solid #222;
+    margin-bottom: 16px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+.legend-box {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 1px solid;
+}
+
+.legend-box.complete {
+    background: linear-gradient(135deg, #0f4d0f 0%, #1a5c1a 100%);
+    border-color: #4ade80;
+}
+
+.legend-box.partial {
+    background: linear-gradient(135deg, #4d3d0f 0%, #5c4a1a 100%);
+    border-color: #f59e0b;
+}
+
+.legend-box.missed {
+    background: linear-gradient(135deg, #4d0f0f 0%, #5c1a1a 100%);
+    border-color: #f87171;
+}
+
+.legend-box.today {
+    background: #1a1a2e;
+    border-color: #4a90e2;
+    border-width: 2px;
+}
+
+/* ===================================
+   SELECTED DATE INFO
+   =================================== */
+
+.selected-date-info {
+    background: #0f0f0f;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.info-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+.info-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #888;
+    font-weight: 500;
+}
+
+.stat-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.perfect-day-badge {
+    background: linear-gradient(135deg, #0f4d0f 0%, #1a5c1a 100%);
+    border: 1px solid #4ade80;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    color: #4ade80;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+@media (max-width: 640px) {
+    .progress-calendar-container {
+        padding: 16px;
+    }
+
+    .custom-calendar {
+        padding: 12px;
+    }
+
+    .custom-calendar .react-calendar__tile {
+        font-size: 12px;
+        padding: 4px;
+    }
+
+    .checkmark {
+        font-size: 12px;
+    }
+
+    .calendar-legend {
+        gap: 12px;
+    }
+
+    .info-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===================================
+   ANIMATIONS
+   =================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.selected-date-info {
+    animation: fadeIn 0.3s ease-out;
+}
+
+.checkmark {
+    animation: fadeIn 0.2s ease-out;
+}

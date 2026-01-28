@@ -1,0 +1,35 @@
+{
+    "name": "habit-maker-backend",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "NO MERCY discipline backend for Ultimate Habit Tracker",
+    "main": "src/server.js",
+    "scripts": {
+        "dev": "nodemon src/server.js",
+        "start": "node src/server.js",
+        "build": "echo 'Backend ready for production'"
+    },
+    "keywords": [
+        "habits",
+        "discipline",
+        "tracking"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "mongoose": "^8.0.3",
+        "bcryptjs": "^2.4.3",
+        "jsonwebtoken": "^9.0.2",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "node-cron": "^3.0.3",
+        "@sendgrid/mail": "^8.1.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
